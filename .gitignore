@@ -1,0 +1,19 @@
+# venv
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Data and heavy files
+data/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.csv
+*.zip
+*.tar.gz
+
+# logs (don't ignore)
+!logs/
+!outputs/
