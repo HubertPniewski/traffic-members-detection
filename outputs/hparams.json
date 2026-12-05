@@ -1,0 +1,12 @@
+{
+    "seed": 42,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "epochs": 5,
+    "sanity_check": true,
+    "sanity_steps": 150,
+    "device": "cpu",
+    "data_dir": "./data",
+    "output_dir": "./outputs",
+    "checkpoint_dir": "./checkpoints"
+}
