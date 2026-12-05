@@ -1,0 +1,15 @@
+2026-12-05 13:31:34,294 | Start | Device: cpu | Hparams: {'seed': 42, 'batch_size': 16, 'learning_rate': 0.001, 'epochs': 5, 'sanity_check': True, 'sanity_steps': 150, 'device': 'cpu', 'data_dir': './data', 'output_dir': './outputs', 'checkpoint_dir': './checkpoints'}
+2026-12-05 13:31:34,406 | === SANITY CHECK: OVERFITTING ON THE 1ST BATCH ===
+2026-12-05 13:31:36,650 | Step [1/150] | Loss: 4.089333
+2026-12-05 13:32:06,928 | Step [15/150] | Loss: 0.329291
+2026-12-05 13:32:47,656 | Step [30/150] | Loss: 0.141777
+2026-12-05 13:33:31,300 | Step [45/150] | Loss: 0.056282
+2026-12-05 13:34:15,157 | Step [60/150] | Loss: 0.024561
+2026-12-05 13:34:58,377 | Step [75/150] | Loss: 0.014747
+2026-12-05 13:35:41,531 | Step [90/150] | Loss: 0.010452
+2026-12-05 13:36:23,730 | Step [105/150] | Loss: 0.008064
+2026-12-05 13:37:04,927 | Step [120/150] | Loss: 0.006523
+2026-12-05 13:37:49,254 | Step [135/150] | Loss: 0.005437
+2026-12-05 13:38:30,534 | Step [150/150] | Loss: 0.004628
+2026-12-05 13:38:31,521 | Sanity Check Final mAP@0.5: 0.9754
+2026-12-05 13:38:31,659 | Zapisano checkpoint: ./checkpoints/sanity_model.pt
